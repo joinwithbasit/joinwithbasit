@@ -1,0 +1,1 @@
+Place the four original PNG files here; see root README.

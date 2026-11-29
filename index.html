@@ -1,0 +1,2163 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Join With Basit — Designer & Developer</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/sections.css"><script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js" defer></script><script src="js/global.js" defer></script></head><body>
+
+<div id="jwh-space" aria-hidden="true"></div>
+<header id="jwb-header">
+
+  <div class="jwh-shell">
+
+    <div class="jwh-bar">
+
+      <!-- BRAND -->
+
+      <a href="/" class="jwh-brand" aria-label="Join with Basit home">
+        joinwithbasit<span>.</span>
+      </a>
+
+      <!-- DESKTOP NAVIGATION -->
+
+      <nav class="jwh-nav" aria-label="Main navigation">
+
+        <div class="jwh-nav-glass"></div>
+
+        <a href="#basit-about" class="jwh-link">
+          About
+        </a>
+
+        <div class="jwh-dropdown">
+
+          <button class="jwh-link jwh-work-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="jwh-work-menu">
+
+            Work
+
+            <svg viewBox="0 0 24 24">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+
+          </button>
+
+          <!-- WORK DROPDOWN -->
+
+          <div class="jwh-dropdown-panel"
+               id="jwh-work-menu"
+               inert>
+
+            <div class="jwh-dropdown-label">
+              <span class="jwh-dot"></span>
+              A LITTLE OF WHAT I DO
+            </div>
+
+            <a href="#jwb-work" class="jwh-menu-item">
+
+              <div class="jwh-menu-icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+              </div>
+
+              <div>
+                <strong>Selected projects</strong>
+                <small>Explore my digital portfolio.</small>
+              </div>
+
+              <span class="jwh-menu-arrow">↗</span>
+
+            </a>
+
+            <a href="https://finspark.finance/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="jwh-menu-item">
+
+              <div class="jwh-menu-icon">F.</div>
+
+              <div>
+                <strong>Finspark</strong>
+                <small>Finance & technology</small>
+              </div>
+
+              <span class="jwh-menu-arrow">↗</span>
+
+            </a>
+
+            <a href="https://daniha.shop/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="jwh-menu-item">
+
+              <div class="jwh-menu-icon">D.</div>
+
+              <div>
+                <strong>Daniha</strong>
+                <small>Fashion & e-commerce</small>
+              </div>
+
+              <span class="jwh-menu-arrow">↗</span>
+
+            </a>
+
+            <a href="#jwb-work" class="jwh-dropdown-footer">
+              Discover all 09 projects
+              <span>→</span>
+            </a>
+
+          </div>
+
+        </div>
+
+        <a href="#jwb-skills" class="jwh-link">
+          Services
+        </a>
+
+        <a href="#jwb-playground" class="jwh-link">
+          Connect
+        </a>
+
+      </nav>
+
+
+      <!-- RIGHT ACTIONS -->
+
+      <div class="jwh-actions">
+
+        <!-- THEME SWITCH -->
+
+        <div id="basitThemeSwitch">
+
+          <button class="theme-toggle jwh-theme-toggle"
+                  type="button"
+                  role="switch"
+                  aria-label="Dark mode"
+                  aria-checked="false">
+
+            <span class="toggle-track">
+
+              <span class="jwh-track-sun track-sun">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="4"/>
+                  <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+                </svg>
+              </span>
+
+              <span class="jwh-track-moon track-moon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2a9 9 0 1 0 11 11Z"/>
+                </svg>
+              </span>
+
+              <span class="jwh-switch-stars">
+                <i></i><i></i><i></i>
+              </span>
+
+              <span class="toggle-ball">
+
+                <span class="ball-sun">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+                  </svg>
+                </span>
+
+                <span class="ball-moon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2a9 9 0 1 0 11 11Z"/>
+                  </svg>
+                </span>
+
+              </span>
+
+            </span>
+
+          </button>
+
+        </div>
+
+
+        <!-- HIRE ME -->
+
+        <a href="#jwb-playground" class="jwh-hire">
+
+          <span class="jwh-hire-shine"></span>
+
+          <span class="jwh-hire-text">Hire me</span>
+
+          <span class="jwh-hire-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </span>
+
+        </a>
+
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button class="jwh-menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="jwh-mobile-menu">
+
+          <span></span>
+          <span></span>
+
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <div class="jwh-mobile-panel"
+         id="jwh-mobile-menu"
+         inert>
+
+      <div class="jwh-mobile-inner">
+
+        <div class="jwh-mobile-label">
+          <span class="jwh-dot"></span>
+          EXPLORE MY LITTLE CORNER OF THE INTERNET
+        </div>
+
+        <a href="#basit-about" class="jwh-mobile-link">
+          <small>01</small>
+          <strong>About me.</strong>
+          <span>↗</span>
+        </a>
+
+        <a href="#jwb-work" class="jwh-mobile-link">
+          <small>02</small>
+          <strong>Selected work.</strong>
+          <span>↗</span>
+        </a>
+
+        <a href="#jwb-skills" class="jwh-mobile-link">
+          <small>03</small>
+          <strong>What I do.</strong>
+          <span>↗</span>
+        </a>
+
+        <a href="#jwb-playground" class="jwh-mobile-link">
+          <small>04</small>
+          <strong>Let's connect.</strong>
+          <span>↗</span>
+        </a>
+
+        <div class="jwh-mobile-bottom">
+
+          <div class="jwh-mobile-status">
+            <span class="jwh-dot"></span>
+            Open for opportunities
+          </div>
+
+          <a href="https://www.linkedin.com/in/basit-shahbaz/"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- READING PROGRESS -->
+
+    <div class="jwh-progress" aria-hidden="true">
+      <span></span>
+    </div>
+
+  </div>
+
+</header>
+
+
+
+
+
+<script src="js/header-1.js"></script>
+
+
+
+
+<script src="js/header-2.js"></script>
+
+
+
+
+
+
+<main>
+
+
+<section id="jwb-hero-v3">
+
+  <!-- 01 / MAIN INTRODUCTION -->
+
+  <div class="jh-intro jh-card">
+
+    <div class="jh-grid-bg"></div>
+    <div class="jh-ambient"></div>
+
+    <div class="jh-topline">
+      <span class="jh-status-dot"></span>
+      <span>INDEPENDENT DESIGNER & DEVELOPER</span>
+      <span class="jh-index">01 — 03</span>
+    </div>
+
+    <div class="jh-main-content">
+
+      <div class="jh-greeting">
+        Hey, I'm Basit. 
+        <span class="jh-wave">&#10035;&#65038;</span>
+      </div>
+
+      <h1 class="jh-title">
+        <span>The internet</span>
+        <span>deserves</span>
+        <span class="jh-highlight">better.</span>
+        <span>Let's build it.</span>
+      </h1>
+
+      <div class="jh-description">
+        I turn ambitious ideas into beautiful,
+        functional digital experiences.
+        <br><br>
+        Designed with intent. Built with precision.
+      </div>
+
+      <div class="jh-actions">
+
+        <a href="#jwb-work" class="jh-primary">
+          Explore my work
+          <svg viewBox="0 0 24 24">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+
+        <a href="#jwb-playground" class="jh-secondary">
+          Let's talk
+          <svg viewBox="0 0 24 24">
+            <path d="M5 12h14m-6-6 6 6-6 6"/>
+          </svg>
+        </a>
+
+      </div>
+
+    </div>
+
+    <button class="jh-scroll" type="button">
+
+      <span class="jh-scroll-circle">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 5v14m-6-6 6 6 6-6"/>
+        </svg>
+      </span>
+
+      <span>
+        THERE'S MORE BELOW
+        <small>Go on, get curious.</small>
+      </span>
+
+    </button>
+
+    <div class="jh-decoration" aria-hidden="true">
+      &#10035;&#65038;
+    </div>
+
+  </div>
+
+
+  <!-- 02 / PORTRAIT -->
+
+  <div class="jh-portrait jh-card">
+
+    <div class="jh-portrait-background">
+
+      <div class="jh-portrait-grid"></div>
+      <div class="jh-portrait-light"></div>
+
+      <div class="jh-orbit jh-orbit-one"></div>
+      <div class="jh-orbit jh-orbit-two"></div>
+      <div class="jh-orbit jh-orbit-three"></div>
+
+      <div class="jh-portrait-type" aria-hidden="true">
+        HUMAN.
+      </div>
+
+    </div>
+
+    <div class="jh-portrait-top">
+
+      <span>THE HUMAN BEHIND THE WORK</span>
+      <span>FIG. 01</span>
+
+    </div>
+
+    <img
+      class="jh-person"
+      src="assets/images/Untitled-design.png" onerror="this.onerror=null;this.src='https://dev-joinwithbasit.pantheonsite.io/wp-content/uploads/2026/11/Untitled-design.png'"
+      alt="Basit Shahbaz — Website Designer and Developer"
+      fetchpriority="high"
+      decoding="async"
+    >
+
+    <div class="jh-portrait-caption">
+
+      <span class="jh-caption-line"></span>
+
+      <strong>Basit Shahbaz.</strong>
+
+      <small>Curious by nature. Creative by choice.</small>
+
+    </div>
+
+    <div class="jh-portrait-coordinate">
+      33° N — 73° E
+    </div>
+
+  </div>
+
+
+  <!-- 03 / CREDIBILITY -->
+
+  <div class="jh-credibility jh-card">
+
+    <div class="jh-cred-grid"></div>
+
+    <div class="jh-cred-light"></div>
+
+    <div class="jh-cred-top">
+
+      <div class="jh-availability">
+        <span></span>
+        Available for opportunities
+      </div>
+
+      <span class="jh-cred-index">03 / 03</span>
+
+    </div>
+
+    <div class="jh-cred-heading">
+
+      <h2>
+        Creativity meets<br>
+        <em>capability.</em>
+      </h2>
+
+      <p>
+        Good design is only half the story.
+        Making it work is the other.
+      </p>
+
+    </div>
+
+    <div class="jh-stats">
+
+      <div class="jh-stat">
+        <div class="jh-stat-value">
+          <span data-count="90">90</span><sup>+</sup>
+        </div>
+        <span class="jh-stat-label">Projects</span>
+        <small>Delivered worldwide</small>
+      </div>
+
+      <div class="jh-stat">
+        <div class="jh-stat-value">
+          <span data-count="3">3</span><sup>+</sup>
+        </div>
+        <span class="jh-stat-label">Years</span>
+        <small>Of experience</small>
+      </div>
+
+      <div class="jh-stat">
+        <div class="jh-stat-value">
+          <span data-count="100">100</span><sup>%</sup>
+        </div>
+        <span class="jh-stat-label">Job success</span>
+        <small>Alhamdulillah</small>
+      </div>
+
+    </div>
+
+    <div class="jh-cred-bottom">
+
+      <span>DESIGN. DEVELOPMENT. DETAILS.</span>
+
+      <a
+        href="https://www.linkedin.com/in/basit-shahbaz/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View LinkedIn profile"
+      >
+        <svg viewBox="0 0 24 24">
+          <path d="M7 17 17 7M7 7h10v10"/>
+        </svg>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+<script src="js/hero-1.js"></script>
+
+
+
+<script src="js/hero-2.js"></script>
+<section id="basit-about" class="jcc">
+<div class="jcc-top"><span><i></i> ABOUT ME / CONTROLLED CHAOS</span><span class="jcc-state" aria-live="polite">SYSTEM ONLINE</span></div>
+<h2 class="jcc-text">I see possibilities where others see problems. I'm <span class="jcc-photo" aria-hidden="true"><img src="assets/images/daniha-27.png" onerror="this.onerror=null;this.src='https://dev-joinwithbasit.pantheonsite.io/wp-content/uploads/2026/11/daniha-27.png'" alt=""></span> <span class="jcc-name">Basit.</span> A designer, developer and a curious mind who loves to <button type="button" class="jcc-pill jcc-break" aria-pressed="false">⚡ Break things</button> just to <button type="button" class="jcc-pill jcc-fix">✳ Build them better.</button> Because the internet deserves more than ordinary.</h2>
+<div class="jcc-bottom"><a href="#basit-experience">More about me ↗</a><span class="jcc-hint">Move through the words. Or break something.</span><button type="button" class="jcc-reset" hidden>↺ Restore text</button></div></section>
+
+<script src="js/about-1.js"></script>
+
+
+<section id="basit-experience" class="basit-experience">
+
+  <div class="experience-divider"></div>
+
+  <div class="experience-layout">
+
+    <!-- LEFT: CAREER STATS -->
+    <div class="experience-stats">
+
+      <div class="stat-item">
+        <div class="stat-number">02</div>
+        <div class="stat-label">Companies</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-number">04</div>
+        <div class="stat-label">Career stages</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-number">17<span>+</span></div>
+        <div class="stat-label">Months of experience</div>
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT: EXPERIENCE TIMELINE -->
+    <div class="experience-list">
+
+      <!-- KIWI LOGICS -->
+      <article class="experience-entry">
+
+        <div class="experience-entry-top">
+
+          <div class="experience-company">
+            Kiwi Logics
+            <span class="experience-type">Contract-based</span>
+          </div>
+
+          <div class="experience-date">
+            Jun 2025 – Aug 2025
+          </div>
+
+        </div>
+
+        <div class="experience-position">
+          Senior WordPress Developer
+        </div>
+
+        <p class="experience-description">
+          Joined as a Senior WordPress Developer & Web Designer,
+          leading advanced projects, managing custom solutions
+          and delivering optimized websites.
+        </p>
+
+        <div class="experience-tags">
+          <span>WordPress</span>
+          <span>Web Design</span>
+          <span>Custom Development</span>
+        </div>
+
+      </article>
+
+
+      <!-- ARKPLUS VISTA -->
+      <article class="experience-entry">
+
+        <div class="experience-entry-top">
+
+          <div class="experience-company">
+            Arkplus VISTA
+          </div>
+
+          <div class="experience-date">
+            Apr 2024 – May 2025
+          </div>
+
+        </div>
+
+        <div class="experience-position">
+          WordPress Developer & Designer
+        </div>
+
+
+        <!-- CAREER PROGRESSION -->
+        <div class="career-progression">
+
+          <div class="progression-item">
+
+            <span class="progression-dot"></span>
+
+            <div class="progression-content">
+
+              <div class="progression-heading">
+                Trainee
+                <span>03 months</span>
+              </div>
+
+              <p>
+                Started as a trainee, refining my WordPress
+                development and design skills.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="progression-item">
+
+            <span class="progression-dot"></span>
+
+            <div class="progression-content">
+
+              <div class="progression-heading">
+                Probation
+              </div>
+
+              <p>
+                Secured a full-time role after successfully
+                completing my internship.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="progression-item progression-highlight">
+
+            <span class="progression-dot"></span>
+
+            <div class="progression-content">
+
+              <div class="progression-heading">
+                Team Lead
+                <span>Promotion</span>
+              </div>
+
+              <p>
+                Promoted to Team Lead, managing a team of
+                04 WordPress development interns.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- JOIN WITH BASIT | SELECTED WORK SECTION -->
+
+
+
+
+
+<section id="jwb-work" class="jwb-work">
+
+  <!-- SECTION INTRO -->
+
+  <div class="jw-intro">
+
+    <div class="jw-label">
+      <span class="jw-status-dot"></span>
+      SELECTED WORK
+      <span class="jw-label-line"></span>
+      01 — 09
+    </div>
+
+    <h2>
+      Little pieces of the internet,<br>
+      <span class="jw-gradient-text">built by me.</span>
+    </h2>
+
+    <p>
+      Different industries. Different challenges.
+      One obsession — building better digital experiences.
+    </p>
+
+  </div>
+
+  <!-- MAIN BENTO GRID -->
+
+  <div class="jw-bento">
+
+    <!-- FEATURED PROJECT -->
+
+    <article class="jw-card jw-featured">
+
+      <div class="jw-card-top">
+        <span class="jw-tag">
+          <span class="jw-status-dot"></span>
+          FEATURED PROJECT
+        </span>
+
+        <span class="jw-index">01 / 09</span>
+      </div>
+
+      <div class="jw-feature-content">
+
+        <div class="jw-feature-text">
+          <span class="jw-eyebrow">FINANCE & TECHNOLOGY</span>
+
+          <h3>Finspark<span>.</span></h3>
+
+          <p>
+            A digital experience for financial services,
+            built around clarity and customer enquiries.
+          </p>
+        </div>
+
+        <!-- INTERACTIVE BROWSER MOCKUP -->
+
+        <div class="jw-browser">
+
+          <div class="jw-browser-bar">
+
+            <div class="jw-browser-dots">
+              <i></i><i></i><i></i>
+            </div>
+
+            <div class="jw-address">
+              <svg viewBox="0 0 24 24">
+                <rect x="5" y="10" width="14" height="11" rx="2"/>
+                <path d="M8 10V6a4 4 0 0 1 8 0v4"/>
+              </svg>
+              finspark.finance
+            </div>
+
+          </div>
+
+          <div class="jw-browser-screen">
+
+            <div class="jw-browser-placeholder">
+
+              <div class="jw-preview-orbit"></div>
+              <div class="jw-preview-orbit jw-orbit-two"></div>
+
+              <span class="jw-preview-label">
+                PROJECT 01 — FINANCE
+              </span>
+
+              <strong>finspark<span>.</span></strong>
+
+              <button
+                type="button"
+                class="jw-load-preview"
+                data-preview="https://finspark.finance/">
+                Load live preview
+                <span>↗</span>
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="jw-feature-bottom">
+
+        <div class="jw-pills">
+          <span>WordPress</span>
+          <span>Finance</span>
+          <span>Web Development</span>
+        </div>
+
+        <a
+          class="jw-round-link"
+          href="https://finspark.finance/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit Finspark Finance">
+          ↗
+        </a>
+
+      </div>
+
+    </article>
+
+    <!-- INTERACTIVE GLOBE -->
+
+    <article class="jw-card jw-global">
+
+      <div class="jw-card-top">
+        <span class="jw-tag">WORK WITHOUT BORDERS</span>
+        <span class="jw-status-dot"></span>
+      </div>
+
+      <h3>Built locally.<br>Experienced globally.</h3>
+
+      <div class="jw-globe-wrap">
+
+        <div id="jw-globe"></div>
+
+        <div class="jw-globe-fallback">
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="83"/>
+            <ellipse cx="100" cy="100" rx="42" ry="83"/>
+            <ellipse cx="100" cy="100" rx="70" ry="83"/>
+            <path d="M17 100H183M30 58Q100 85 170 58M30 142Q100 115 170 142"/>
+            <circle cx="137" cy="77" r="4" fill="currentColor"/>
+            <circle cx="58" cy="88" r="4" fill="currentColor"/>
+            <circle cx="146" cy="148" r="4" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <div class="jw-globe-hint">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 12h18M12 3v18M7 8l-4 4 4 4M17 8l4 4-4 4"/>
+          </svg>
+          Drag to explore
+        </div>
+
+      </div>
+
+      <div class="jw-global-bottom">
+        <span class="jw-location">
+          <span class="jw-status-dot"></span>
+          Based in Pakistan
+        </span>
+        <span>Connected worldwide.</span>
+      </div>
+
+    </article>
+
+    <!-- PROJECT COUNTER -->
+
+    <article class="jw-card jw-stat">
+
+      <span class="jw-stat-icon">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="3"/>
+          <path d="M3 8h18M8 8v13"/>
+        </svg>
+      </span>
+
+      <div class="jw-stat-value">
+        <span class="jw-counter" data-count="9">09</span>
+      </div>
+
+      <h4>Selected projects</h4>
+      <p>Ideas turned into reality.</p>
+
+    </article>
+
+    <!-- INDUSTRY CARD -->
+
+    <article class="jw-card jw-stat jw-industry-stat">
+
+      <span class="jw-stat-icon">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="3"/>
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 3v6M12 15v6M3 12h6M15 12h6"/>
+        </svg>
+      </span>
+
+      <div class="jw-stat-value jw-infinity">∞</div>
+
+      <h4>Possibilities</h4>
+      <p>Never limited to one industry.</p>
+
+    </article>
+
+  </div>
+
+  <!-- PROJECT GALLERY HEADER -->
+
+  <div class="jw-gallery-header">
+
+    <div>
+      <div class="jw-label">
+        <span class="jw-status-dot"></span>
+        THE PROJECT ARCHIVE
+      </div>
+      <h3>Explore my work.</h3>
+    </div>
+
+    <div class="jw-filters" aria-label="Filter projects">
+
+      <button type="button" class="jw-filter active" data-filter="all" aria-pressed="true">
+        All
+      </button>
+
+      <button type="button" class="jw-filter" data-filter="business" aria-pressed="false">
+        Business
+      </button>
+
+      <button type="button" class="jw-filter" data-filter="commerce" aria-pressed="false">
+        E-commerce
+      </button>
+
+      <button type="button" class="jw-filter" data-filter="personal" aria-pressed="false">
+        Personal
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- PROJECTS GENERATED BY JAVASCRIPT -->
+
+  <div id="jw-project-grid" class="jw-project-grid"></div>
+
+  <!-- EXPAND GALLERY -->
+
+  <button type="button" id="jw-show-all" class="jw-show-all" aria-expanded="false">
+
+    <span class="jw-show-icon">
+      <svg viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1"/>
+        <rect x="14" y="3" width="7" height="7" rx="1"/>
+        <rect x="3" y="14" width="7" height="7" rx="1"/>
+        <rect x="14" y="14" width="7" height="7" rx="1"/>
+      </svg>
+    </span>
+
+    <span class="jw-show-text">
+      <strong>There's more to explore.</strong>
+      <small>Discover all 9 projects</small>
+    </span>
+
+    <span class="jw-show-arrow">↓</span>
+
+  </button>
+
+  <div class="jw-end-note">
+    <span></span>
+    Every project is a new perspective.
+    <span></span>
+  </div>
+
+</section>
+
+
+
+<script src="js/work-1.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="jwb-universe" aria-label="Beyond the ordinary">
+ <div class="ju-stage">
+  <div class="ju-frame">
+   <canvas class="ju-canvas" aria-hidden="true"></canvas>
+   <div class="ju-grid"></div>
+   <div class="ju-top"><span><svg class="ju-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M3 12h18M5.64 5.64l12.72 12.72M18.36 5.64 5.64 18.36"/></svg> JOINWITHBASIT / EXPERIMENT 01</span><span>THE CREATIVE UNIVERSE</span></div>
+   <div class="ju-copy" aria-hidden="true">
+    <div class="ju-scene ju-first"><small>A DIFFERENT PERSPECTIVE</small><h2>Creativity has<br>no <em>limits.</em></h2><p>Scroll to enter my world.</p></div>
+    <div class="ju-scene ju-middle"><small>IMAGINATION WITHOUT BOUNDARIES</small><h2>Beyond the<br><em>ordinary.</em></h2><p>Designed to be felt. Engineered to perform.</p></div>
+    <div class="ju-scene ju-last"><small>THE POSSIBILITIES ARE ENDLESS</small><h2>Imagine what<br>we could <em>build.</em></h2><p>Where imagination meets engineering.</p><a href="#jwb-playground" tabindex="-1">Let's create together <svg class="ju-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+   </div>
+   <div class="ju-bottom"><span>ZERO GRAVITY / LIVE 3D</span><span class="ju-track"><i></i></span><span class="ju-percent">00%</span></div>
+  </div>
+ </div>
+</section>
+
+<script src="js/universe-1.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="jwb-skills">
+
+  <!-- SECTION INTRO -->
+
+  <div class="js-intro">
+
+    <div class="js-label">
+      <span class="js-dot"></span>
+      EXPERTISE & CAPABILITIES
+      <span class="js-line"></span>
+      01 — 06
+    </div>
+
+    <h2>
+      A little creativity.<br>
+      <span>A lot of functionality.</span>
+    </h2>
+
+    <p>
+      A combination of design, development and curiosity.
+      Here's what happens when they work together.
+    </p>
+
+  </div>
+
+
+  <!-- BENTO GRID -->
+
+  <div class="js-bento">
+
+    <!-- 01 WORDPRESS DEVELOPMENT -->
+
+    <article class="js-card js-wordpress">
+
+      <div class="js-card-label">
+        <span>01 / DEVELOPMENT</span>
+        <span class="js-live">
+          <i></i> INTERACTIVE
+        </span>
+      </div>
+
+      <h3>WordPress,<br>without limits.</h3>
+
+      <p>
+        From a blank canvas to a fully functioning website.
+        Built around your ideas, not template limitations.
+      </p>
+
+      <!-- MINI WEBSITE BUILDER -->
+
+      <div class="js-builder">
+
+        <div class="js-builder-top">
+
+          <div class="js-window-dots">
+            <i></i><i></i><i></i>
+          </div>
+
+          <span>Visual Experience Builder</span>
+
+          <span class="js-builder-live">● LIVE</span>
+
+        </div>
+
+        <div class="js-builder-body">
+
+          <div class="js-builder-sidebar">
+
+            <span>ELEMENTS</span>
+
+            <button type="button" data-add="heading">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 5h16M12 5v14M8 19h8"/>
+              </svg>
+              Heading
+            </button>
+
+            <button type="button" data-add="image">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <circle cx="8" cy="8" r="2"/>
+                <path d="m3 17 6-6 5 5 3-3 4 4"/>
+              </svg>
+              Image
+            </button>
+
+            <button type="button" data-add="button">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="6" width="18" height="12" rx="4"/>
+                <path d="M8 12h8"/>
+              </svg>
+              Button
+            </button>
+
+            <button type="button" data-add="layout">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9h18M12 9v12"/>
+              </svg>
+              Layout
+            </button>
+
+          </div>
+
+          <div class="js-builder-canvas">
+
+            <div class="js-mini-nav">
+              <strong>studio.</strong>
+              <span>MENU ☰</span>
+            </div>
+
+            <div class="js-mini-content">
+
+              <small>IMAGINATION MEETS CODE</small>
+
+              <strong>Make it<br>extraordinary.</strong>
+
+              <div id="js-added-elements"></div>
+
+              <div class="js-canvas-empty">
+                <span>+</span>
+                Add an element
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="js-builder-footer">
+
+          <span id="js-builder-status" aria-live="polite">
+            Select an element to start building.
+          </span>
+
+          <button type="button" id="js-builder-reset">
+            ↻ Reset
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="js-wordpress-bottom">
+
+        <div class="js-pills">
+          <span>WordPress</span>
+          <span>Elementor</span>
+          <span>Custom Solutions</span>
+        </div>
+
+        <span class="js-arrow">↗</span>
+
+      </div>
+
+    </article>
+
+
+    <!-- 02 UI UX DESIGN -->
+
+    <article class="js-card js-design">
+
+      <div class="js-card-label">
+        <span>02 / UI & UX DESIGN</span>
+        <span>✳</span>
+      </div>
+
+      <h3>Design with intention.</h3>
+
+      <p>
+        Turning ordinary interfaces into thoughtful experiences.
+      </p>
+
+      <div class="js-comparison" id="js-comparison">
+
+        <!-- BEFORE -->
+
+        <div class="js-before">
+
+          <div class="js-before-nav">
+            WEBSITE
+            <span>Home About Contact</span>
+          </div>
+
+          <div class="js-before-content">
+            <strong>Welcome to our website</strong>
+            <p>We provide professional services.</p>
+            <span>Learn More</span>
+          </div>
+
+          <div class="js-before-blocks">
+            <i></i><i></i><i></i>
+          </div>
+
+        </div>
+
+        <!-- AFTER -->
+
+        <div class="js-after">
+
+          <div class="js-after-nav">
+            studio<span>.</span>
+            <small>MENU ☰</small>
+          </div>
+
+          <div class="js-after-content">
+
+            <small>DESIGNED TO BE DIFFERENT</small>
+
+            <strong>
+              Make ideas<br>
+              <em>matter.</em>
+            </strong>
+
+            <span>Discover more ↗</span>
+
+          </div>
+
+          <div class="js-after-orbit"></div>
+
+        </div>
+
+        <div class="js-compare-divider">
+          <span>‹ ›</span>
+        </div>
+
+        <span class="js-before-label">BEFORE</span>
+        <span class="js-after-label">AFTER</span>
+
+        <input
+          id="js-compare-slider"
+          type="range"
+          min="0"
+          max="100"
+          value="50"
+          aria-label="Compare original and redesigned interface">
+
+      </div>
+
+      <div class="js-hint">
+        <span>↔</span>
+        Drag to experience the difference.
+      </div>
+
+    </article>
+
+
+    <!-- 03 CUSTOM DEVELOPMENT -->
+
+    <article class="js-card js-code">
+
+      <div class="js-card-label">
+        <span>03 / CUSTOM DEVELOPMENT</span>
+        <span>&lt;/&gt;</span>
+      </div>
+
+      <h3>Beyond drag & drop.</h3>
+
+      <p>
+        When existing tools aren't enough, I build my own.
+      </p>
+
+      <div class="js-editor">
+
+        <div class="js-editor-tabs">
+
+          <button type="button" class="active" data-code="html">
+            HTML
+          </button>
+
+          <button type="button" data-code="css">
+            CSS
+          </button>
+
+          <button type="button" data-code="javascript">
+            JS
+          </button>
+
+          <span>●</span>
+
+        </div>
+
+        <div class="js-code-body" id="js-code-body"></div>
+
+      </div>
+
+      <div class="js-code-bottom">
+
+        <span>
+          <i></i> Ready to execute
+        </span>
+
+        <button type="button" id="js-run-code">
+          ▶ Run code
+        </button>
+
+      </div>
+
+      <div id="js-code-output" aria-live="polite"></div>
+
+    </article>
+
+
+    <!-- 04 E-COMMERCE -->
+
+    <article class="js-card js-commerce">
+
+      <div class="js-card-label">
+        <span>04 / E-COMMERCE</span>
+        <span>↗</span>
+      </div>
+
+      <h3>Built to sell.</h3>
+
+      <p>
+        Shopping experiences designed around real business needs.
+      </p>
+
+      <div class="js-shop">
+
+        <div class="js-shop-header">
+
+          <strong>the store.</strong>
+
+          <button
+            type="button"
+            id="js-cart-toggle"
+            aria-label="View demo shopping cart"
+            aria-expanded="false">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M5 7h14l2 14H3L5 7Z"/>
+              <path d="M8 9V5a4 4 0 0 1 8 0v4"/>
+            </svg>
+
+            <span id="js-cart-count">0</span>
+
+          </button>
+
+        </div>
+
+        <div class="js-shop-product">
+
+          <div class="js-product-art">
+
+            <svg viewBox="0 0 160 160">
+
+              <defs>
+                <linearGradient id="js-bag-gradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#78baff"/>
+                  <stop offset="1" stop-color="#0756b4"/>
+                </linearGradient>
+              </defs>
+
+              <ellipse
+                cx="80" cy="143" rx="48" ry="7"
+                fill="#003363" opacity=".13"/>
+
+              <path
+                d="M57 49V33a23 23 0 0 1 46 0v16"
+                fill="none"
+                stroke="#1766b8"
+                stroke-width="6"/>
+
+              <path
+                d="M34 46H126L137 135H23Z"
+                fill="url(#js-bag-gradient)"
+                stroke="none"/>
+
+              <path
+                d="M34 46 47 135H23Z"
+                fill="#064f9e"
+                stroke="none"
+                opacity=".6"/>
+
+              <text
+                x="80" y="96"
+                text-anchor="middle"
+                font-size="17"
+                font-weight="800"
+                fill="white"
+                stroke="none">
+                studio.
+              </text>
+
+            </svg>
+
+          </div>
+
+          <div class="js-product-details">
+
+            <small>DEMO PRODUCT</small>
+
+            <strong>Everyday Tote</strong>
+
+            <span>$24.00</span>
+
+            <button type="button" id="js-add-cart">
+              Add to bag +
+            </button>
+
+          </div>
+
+        </div>
+
+        <div id="js-cart-panel" hidden>
+
+          <div>
+            <strong>Your demo bag</strong>
+            <span id="js-cart-total">$0.00</span>
+          </div>
+
+          <p id="js-cart-description">
+            Your bag is empty.
+          </p>
+
+          <button type="button" id="js-clear-cart">
+            Clear bag
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="js-hint" id="js-shop-hint" aria-live="polite">
+        Try adding the product to your bag.
+      </div>
+
+    </article>
+
+
+    <!-- 05 RESPONSIVE DEVELOPMENT -->
+
+    <article class="js-card js-responsive">
+
+      <div class="js-card-label">
+        <span>05 / RESPONSIVE DESIGN</span>
+        <span>⌘</span>
+      </div>
+
+      <h3>Every screen matters.</h3>
+
+      <p>
+        One experience, intelligently adapted to every device.
+      </p>
+
+      <div class="js-device-controls">
+
+        <button type="button" class="active" data-device="desktop" aria-label="Desktop preview" aria-pressed="true">
+
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <path d="M12 17v4M7 21h10"/>
+          </svg>
+
+        </button>
+
+        <button type="button" data-device="tablet" aria-label="Tablet preview" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24">
+            <rect x="4" y="2" width="16" height="20" rx="3"/>
+            <path d="M11 18h2"/>
+          </svg>
+
+        </button>
+
+        <button type="button" data-device="mobile" aria-label="Mobile preview" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24">
+            <rect x="7" y="2" width="10" height="20" rx="3"/>
+            <path d="M11 18h2"/>
+          </svg>
+
+        </button>
+
+      </div>
+
+      <div class="js-device-stage">
+
+        <div id="js-device" class="desktop">
+
+          <div class="js-device-screen">
+
+            <div class="js-device-nav">
+              <strong>studio.</strong>
+              <span>☰</span>
+            </div>
+
+            <div class="js-device-hero">
+
+              <small>BUILT FOR EVERYONE</small>
+
+              <strong>Good design.<br>Any screen.</strong>
+
+              <span>Explore ↗</span>
+
+            </div>
+
+            <div class="js-device-blocks">
+              <i></i><i></i><i></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="js-hint" id="js-device-label">
+        Desktop experience
+      </div>
+
+    </article>
+
+
+    <!-- 06 TECH STACK -->
+
+    <article class="js-card js-toolkit">
+
+      <div class="js-toolkit-intro">
+
+        <div class="js-card-label">
+          06 / MY DIGITAL TOOLKIT
+        </div>
+
+        <h3>The tools behind<br>the experience.</h3>
+
+        <p>
+          Different tools. One creative mindset.
+        </p>
+
+      </div>
+
+      <div class="js-tools">
+
+        <button type="button" data-tool="WordPress" data-detail="Flexible content management and custom website development.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=wordpress.org&amp;sz=64';"></span>
+          WordPress
+        </button>
+
+        <button type="button" data-tool="Elementor" data-detail="Responsive visual development with custom interactions and layouts.">
+          <span><img src="https://www.google.com/s2/favicons?domain=elementor.com&sz=64" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=elementor.com&amp;sz=64';"></span>
+          Elementor
+        </button>
+
+        <button type="button" data-tool="Figma" data-detail="Interface design, wireframes and thoughtful digital experiences.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=figma.com&amp;sz=64';"></span>
+          Figma
+        </button>
+
+        <button type="button" data-tool="HTML5" data-detail="Semantic, structured foundations for modern websites.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=html.spec.whatwg.org&amp;sz=64';"></span>
+          HTML5
+        </button>
+
+        <button type="button" data-tool="CSS3" data-detail="Responsive layouts, custom animations and visual styling.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=w3.org&amp;sz=64';"></span>
+          CSS3
+        </button>
+
+        <button type="button" data-tool="JavaScript" data-detail="Interactive interfaces and custom front-end functionality.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=javascript.com&amp;sz=64';"></span>
+          JavaScript
+        </button>
+
+        <button type="button" data-tool="WooCommerce" data-detail="Product catalogues, shopping experiences and e-commerce websites.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/woocommerce/woocommerce-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=woocommerce.com&amp;sz=64';"></span>
+          WooCommerce
+        </button>
+
+        <button type="button" data-tool="Canva" data-detail="Visual content and creative assets for digital brands.">
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" alt="" width="30" height="30" decoding="async" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=canva.com&amp;sz=64';"></span>
+          Canva
+        </button>
+
+        <div id="js-tool-description" aria-live="polite">
+          Select a tool to explore my expertise.
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+
+  <div class="js-end-note">
+    <span></span>
+    Curiosity is my favourite development tool.
+    <span></span>
+  </div>
+
+</section>
+
+
+
+
+
+<script src="js/skills-1.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="jwb-playground">
+
+  <div class="pg-heading">
+    <div class="pg-eyebrow">
+      <i></i> ONE LAST THING
+      <span></span> YOUR TURN
+    </div>
+
+    <h2>Enough about me.<br>
+      <em>Let's talk about you.</em>
+    </h2>
+
+    <p>Every great project starts with a little curiosity.
+      Let's see where yours takes us.</p>
+  </div>
+
+  <div class="pg-grid">
+
+    <!-- INTERACTIVE PROJECT FORM -->
+
+    <div class="pg-card pg-builder">
+
+      <div class="pg-top">
+        <span>01 / PROJECT PLAYGROUND</span>
+        <span class="pg-live"><i></i> INTERACTIVE</span>
+      </div>
+
+      <div class="pg-step">
+        <span class="pg-number">01</span>
+        <h3>What are we creating?</h3>
+      </div>
+
+      <div class="pg-options">
+
+        <button type="button" class="pg-option active"
+          data-project="Website" aria-pressed="true">
+
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="16" rx="3"/>
+            <path d="M3 9h18M7 6.5h.01M10 6.5h.01M7 13h5M7 16h10"/>
+          </svg>
+
+          <span>Website</span>
+          <small>Build something new</small>
+          <i class="pg-check"></i>
+        </button>
+
+        <button type="button" class="pg-option"
+          data-project="Online store" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24">
+            <path d="M5 8h14l2 13H3L5 8z"/>
+            <path d="M9 10V6a3 3 0 0 1 6 0v4"/>
+          </svg>
+
+          <span>Online store</span>
+          <small>Turn visits into sales</small>
+          <i class="pg-check"></i>
+        </button>
+
+        <button type="button" class="pg-option"
+          data-project="Redesign" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24">
+            <path d="m4 20 12-12 4 4L8 24" transform="translate(0 -3)"/>
+            <path d="m16 2 1 3 3 1-3 1-1 3-1-3-3-1 3-1zM5 3v6M2 6h6"/>
+          </svg>
+
+          <span>Redesign</span>
+          <small>A fresh perspective</small>
+          <i class="pg-check"></i>
+        </button>
+
+        <button type="button" class="pg-option"
+          data-project="Hiring or collaboration" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="7" width="18" height="14" rx="3"/>
+            <path d="M8 7V4h8v3M3 13h18M10 13v3h4v-3"/>
+          </svg>
+
+          <span>Hire me</span>
+          <small>Let's work together</small>
+          <i class="pg-check"></i>
+        </button>
+
+      </div>
+
+      <!-- BUDGET -->
+
+      <div class="pg-budget-section">
+
+        <div class="pg-step">
+          <span class="pg-number">02</span>
+          <h3>What's your budget?</h3>
+          <span class="pg-optional">OPTIONAL</span>
+        </div>
+
+        <div class="pg-budget">
+
+          <div class="pg-budget-top">
+            <span>Estimated investment</span>
+            <strong id="pg-budget-value">Let's discuss</strong>
+          </div>
+
+          <input type="range"
+            id="pg-range"
+            min="0" max="5" step="1" value="0"
+            aria-label="Estimated project budget">
+
+          <div class="pg-range-labels">
+            <span>Not sure</span>
+            <span>$500</span>
+            <span>$2,000+</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PERSONAL DETAILS -->
+
+      <div class="pg-step">
+        <span class="pg-number">03</span>
+        <h3>Make it yours.</h3>
+      </div>
+
+      <div class="pg-inputs">
+
+        <label for="pg-name">Your name</label>
+
+        <input type="text"
+          id="pg-name"
+          placeholder="What should I call you?"
+          maxlength="45"
+          autocomplete="name">
+
+        <label for="pg-idea">
+          A little about your idea
+          <span>Optional</span>
+        </label>
+
+        <textarea id="pg-idea"
+          rows="3"
+          maxlength="600"
+          placeholder="I've been thinking about..."></textarea>
+
+      </div>
+
+      <div class="pg-finish">
+        <div class="pg-finish-top"><span>YOUR PROJECT AT A GLANCE</span></div>
+        <div class="pg-summary"><div><small>PROJECT</small><strong id="pg-summary-project">Website</strong></div><div id="pg-summary-budget-box"><small>INVESTMENT</small><strong id="pg-summary-budget">Let's discuss</strong></div></div>
+        <a class="pg-finish-send" id="pg-finish-send" href="https://wa.me/923184955570" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.5 7.8L3 21l1.7-4.5A9 9 0 1 1 21 11.5z"/><path d="M8 8c-2 3 5 10 8 7l-3-2-1 1-3-3 1-1-2-2z"/></svg><span>Send my project brief</span><span aria-hidden="true">↗</span></a>
+        <p>No commitment. Just a conversation on WhatsApp.</p>
+      </div>
+
+      <div class="pg-privacy">
+        <svg viewBox="0 0 24 24">
+          <rect x="5" y="10" width="14" height="11" rx="3"/>
+          <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+        </svg>
+        Your details stay here until you choose to connect.
+      </div>
+      <button type="button" id="pg-reset">↺ Reset details</button>
+
+    </div>
+
+
+    <!-- RIGHT SIDE BENTO -->
+
+    <div class="pg-right">
+
+      <!-- LIVE PROJECT TICKET -->
+
+      <div class="pg-card pg-ticket-card">
+
+        <div class="pg-grid-pattern"></div>
+        <div class="pg-orb"></div>
+
+        <div class="pg-top">
+          <span>02 / THE CREATIVE JOURNEY</span>
+          <span>FIG. 01</span>
+        </div>
+
+        <div class="pg-ticket-heading">
+          <h3>Good ideas<br>deserve a ticket.</h3>
+          <p>Here's yours. Made exclusively for you.</p>
+        </div>
+
+        <div class="pg-ticket-stage">
+
+          <div class="pg-ticket" id="pg-ticket">
+
+            <div class="pg-shine"></div>
+
+            <div class="pg-ticket-main">
+
+              <div class="pg-ticket-brand">
+                <strong>joinwithbasit.</strong>
+                <span>CREATIVE PASS</span>
+              </div>
+
+              <div class="pg-ticket-caption">
+                ADMIT ONE · UNLIMITED POSSIBILITIES
+              </div>
+
+              <div class="pg-passenger" id="pg-passenger">
+                Your next<br>big thing.
+              </div>
+
+              <div class="pg-ticket-details">
+
+                <div>
+                  <small>DESTINATION</small>
+                  <strong id="pg-ticket-project">Website</strong>
+                </div>
+
+                <div>
+                  <small>INVESTMENT</small>
+                  <strong id="pg-ticket-budget">Let's discuss</strong>
+                </div>
+
+              </div>
+
+              <div class="pg-ticket-route">
+
+                <div>
+                  <strong>IDEA</strong>
+                  <small>Where we start</small>
+                </div>
+
+                <div class="pg-route-line">
+                  <i></i>
+                  <svg viewBox="0 0 24 24">
+                    <path d="m22 2-7 20-4-9-9-4 20-7zM22 2 11 13"/>
+                  </svg>
+                </div>
+
+                <div>
+                  <strong>LIVE</strong>
+                  <small>Where we go</small>
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="pg-perforation"></div>
+
+            <div class="pg-ticket-stub">
+
+              <div class="pg-barcode" aria-hidden="true"></div>
+
+              <div class="pg-ticket-id">
+                JWB — <span id="pg-ticket-id">0001</span>
+              </div>
+
+              <div class="pg-stamp">READY<br>TO BUILD</div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="pg-ticket-hint">
+          <i></i> LIVE TICKET · UPDATES AS YOU TYPE
+        </div>
+
+        <a href="https://wa.me/923184955570"
+          id="pg-send"
+          class="pg-send"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          <svg viewBox="0 0 24 24">
+            <path d="M21 11.5a9 9 0 0 1-13.5 7.8L3 21l1.7-4.5A9 9 0 1 1 21 11.5z"/>
+            <path d="M8 8c-2 3 5 10 8 7l-3-2-1 1-3-3 1-1-2-2z"/>
+          </svg>
+
+          <span>Let's make it happen</span>
+
+          <svg class="pg-send-arrow" viewBox="0 0 24 24">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+
+        </a>
+
+        <div class="pg-send-note">
+          Opens WhatsApp with your personalized project brief.
+        </div>
+
+        <div class="pg-confetti" aria-hidden="true"></div>
+
+      </div>
+
+
+      <!-- COMPACT SOCIAL BENTO -->
+
+      <div class="pg-card pg-social">
+
+        <div class="pg-top">
+          <span>03 / ELSEWHERE</span>
+          <span class="pg-blue-dot"></span>
+        </div>
+
+        <h3>Not ready yet?</h3>
+        <p>We can still be internet friends.</p>
+
+        <div class="pg-social-grid">
+
+          <a href="https://www.linkedin.com/in/basit-shahbaz/"
+            target="_blank" rel="noopener noreferrer"
+            class="pg-social-link">
+
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="3"/>
+              <path d="M8 10v7M8 7h.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/>
+            </svg>
+
+            <span>LinkedIn</span>
+            <small>↗</small>
+
+          </a>
+
+          <a href="https://www.instagram.com/iambasitshahbaz/"
+            target="_blank" rel="noopener noreferrer"
+            class="pg-social-link">
+
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M17.5 6.5h.01"/>
+            </svg>
+
+            <span>Instagram</span>
+            <small>↗</small>
+
+          </a>
+
+          <a href="mailto:joinwithbasit@gmail.com"
+            class="pg-social-link">
+
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="3"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+
+            <span>Email</span>
+            <small>↗</small>
+
+          </a>
+
+          <a href="https://dev-joinwithbasit.pantheonsite.io/wp-content/uploads/2026/11/BSM-CV.pdf"
+            target="_blank" rel="noopener noreferrer"
+            download="Basit-Shahbaz-CV.pdf"
+            class="pg-social-link">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M5 3h10l4 4v14H5zM14 3v5h5M12 11v6m-3-3 3 3 3-3"/>
+            </svg>
+
+            <span>Résumé</span>
+            <small>↓</small>
+
+          </a>
+
+        </div>
+
+        <button type="button" id="pg-copy"
+          class="pg-email-copy">
+
+          <span id="pg-copy-text">joinwithbasit@gmail.com</span>
+
+          <svg viewBox="0 0 24 24">
+            <rect x="8" y="8" width="12" height="12" rx="2"/>
+            <path d="M16 8V4H4v12h4"/>
+          </svg>
+
+        </button>
+
+        <span class="pg-sr-only"
+          id="pg-copy-status" role="status"></span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- MEMORABLE FAREWELL STRIP -->
+
+  <div class="pg-card pg-goodbye">
+
+    <div class="pg-goodbye-content">
+
+      <div class="pg-top">
+        <span>04 / BEFORE YOU GO</span>
+      </div>
+
+      <h3 id="pg-goodbye-title">
+        Hey, you made it this far.
+      </h3>
+
+      <p id="pg-goodbye-text" aria-live="polite">
+        That means a lot. Thanks for spending a little
+        piece of your day here.
+      </p>
+
+    </div>
+
+    <div class="pg-wave-area">
+
+      <div class="pg-wave-ring"></div>
+      <div class="pg-wave-ring pg-wave-ring-two"></div>
+
+      <button type="button"
+        id="pg-wave"
+        aria-label="Wave goodbye">
+
+        <span class="pg-hand">👋</span>
+
+      </button>
+
+      <span id="pg-wave-label">TAP TO SAY HI</span>
+
+    </div>
+
+    <div class="pg-farewell-particles"
+      aria-hidden="true"></div>
+
+  </div>
+
+  <div class="pg-ending">
+    <span></span>
+    The end of a page. The start of a possibility.
+    <span></span>
+  </div>
+
+</section>
+
+
+
+
+
+<script src="js/playground-1.js"></script>
+
+
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+<footer id="jwb-footer">
+<div class="jf-kicker"><span>● THE FINAL PIXEL</span><span>BUILT WITH CURIOSITY</span></div>
+<div class="jf-grid">
+<section class="jf-card jf-main"><small>● OPEN FOR OPPORTUNITIES</small><h2>Good things start<br>with a hello.</h2><p>Have something in mind? I'd love to hear it.</p><a class="jf-cta" href="mailto:joinwithbasit@gmail.com">Let's talk <span>↗</span></a></section>
+<section class="jf-card jf-nav"><small>01 / EXPLORE</small><a href="#basit-about">About me <span>↗</span></a><a href="#jwb-work">Selected work <span>↗</span></a><a href="#jwb-skills">Services <span>↗</span></a><a href="https://dev-joinwithbasit.pantheonsite.io/wp-content/uploads/2026/11/BSM-CV.pdf" target="_blank" rel="noopener">View my CV <span>↗</span></a></section>
+<section class="jf-card jf-social"><small>02 / ELSEWHERE</small><h3>Stay connected.</h3><div class="jf-socials"><a aria-label="Instagram" title="Instagram" href="https://www.instagram.com/iambasitshahbaz/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a><a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/basit-shahbaz/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 9v10M5 5v.01M10 19V9m0 4c0-5 9-5 9 0v6"/></svg></a><a aria-label="WhatsApp" title="WhatsApp" href="https://wa.me/923184955570" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1-4a9 9 0 1 1 4 4zM9 8c-3 3 4 10 7 7l-3-2-1 1-3-3 1-1z"/></svg></a><button type="button" class="jf-copy" aria-label="Copy email address" title="Copy email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></button></div><span class="jf-feedback" aria-live="polite">Find me beyond this website.</span></section>
+<section class="jf-card jf-time"><small>03 / SOMEWHERE IN PAKISTAN</small><div class="jf-clock">--:--</div><div class="jf-time-bottom"><span>Local time · PKT</span><button class="jf-top" type="button" aria-label="Back to top"><svg viewBox="0 0 40 40"><circle class="jf-ring-bg" cx="20" cy="20" r="17"/><circle class="jf-ring" cx="20" cy="20" r="17"/><path d="M20 27V13m-6 6 6-6 6 6"/></svg></button></div></section>
+</div>
+<section class="jf-sky" aria-label="Above the clouds interactive wordmark">
+<div class="jf-sky-content"><small>SEE YOU ABOVE THE ORDINARY.</small><a class="jf-brand" href="/" aria-label="Join with Basit, home">joinwithbasit<span>.</span></a><p>Good design. Endless curiosity.</p></div>
+<canvas class="jf-clouds" aria-hidden="true"></canvas><button type="button" class="jf-reveal" aria-pressed="false">Clear the clouds <span>✳</span></button><span class="jf-hint">Move your cursor to explore</span>
+</section>
+<div class="jf-bottom"><span>© <span class="jf-year">2026</span> joinwithbasit.</span><span>Designed with purpose. Built with curiosity.</span><a href="mailto:joinwithbasit@gmail.com">Say hello ↗</a></div>
+</footer>
+
+<script src="js/footer-1.js"></script>
+
+
+
+
+</body></html>
