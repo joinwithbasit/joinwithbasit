@@ -132,13 +132,9 @@
   const spacer=document.getElementById("jwh-space");
   const editing=document.body.classList.contains("elementor-editor-active");
   if(!editing){
-    document.body.appendChild(header);
-    const reserve=()=>{
-      const mobile=window.innerWidth<=600;
-      spacer.style.height=(mobile?90:112)+"px";
-    };
-    reserve();
-    window.addEventListener("resize",reserve,{passive:true});
+    // Standalone markup already places the fixed header directly in the body.
+    // CSS reserves its height before paint, avoiding a full-page synchronous reflow.
+    if(header.parentNode!==document.body)document.body.appendChild(header);
   }else{
     header.style.position="relative";
     header.style.top="auto";
@@ -635,7 +631,7 @@
 
   });
 
-  updateScroll();
+  if(window.scrollY>0)requestAnimationFrame(updateScroll);
 
 
   /* =================================

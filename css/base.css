@@ -1,1 +1,21 @@
+/* latin-ext */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(../assets/fonts/figtree-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(../assets/fonts/figtree-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#jwh-space{height:112px}@media(max-width:600px){#jwh-space{height:90px}}
 *{box-sizing:border-box}html{scrollbar-width:thin;scrollbar-color:#8aafdf #edf4fc}body{margin:0;font-family:Figtree,sans-serif;background:#f7fbff;color:#102b54;font-variant-emoji:text}main{width:calc(100% - 40px);max-width:1140px;margin:auto}main>section{margin-left:auto;margin-right:auto}#jwb-footer{width:calc(100% - 40px)!important}button,input,textarea,select{font:inherit}button{cursor:pointer}html.lenis,html.lenis body{height:auto}html.lenis{scroll-behavior:auto!important}.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}.lenis.lenis-stopped{overflow:hidden}.lenis.lenis-smooth iframe{pointer-events:none}::-webkit-scrollbar{width:7px}::-webkit-scrollbar-track{background:#edf4fc}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#2866d2,#008eae);border-radius:20px}html[data-theme=dark]{scrollbar-color:#365b88 #101624}html[data-theme=dark]::-webkit-scrollbar-track{background:#101624}html[data-theme=dark]::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#365b88,#2866a2)}.jwb-safe-symbol{display:inline-block;font-family:Arial,Helvetica,sans-serif!important;font-variant-emoji:text!important;font-style:normal;line-height:1;vertical-align:baseline}.jwb-safe-symbol svg{display:inline-block!important;width:1em!important;height:1em!important;vertical-align:-.08em;overflow:visible;pointer-events:none}@media(max-width:600px){main,#jwb-footer{width:calc(100% - 28px)!important}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

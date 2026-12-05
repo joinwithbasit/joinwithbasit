@@ -551,23 +551,9 @@
 
   function loadThree() {
 
-    if (window.THREE) {
-      initializeGlobe();
-      return;
-    }
-
-    const script = document.createElement("script");
-
-    script.src =
-      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js";
-
-    script.onload = initializeGlobe;
-
-    script.onerror = function () {
+    window.jwbLoadThree().then(initializeGlobe).catch(() => {
       root.querySelector(".jw-globe-hint").style.display = "none";
-    };
-
-    document.head.appendChild(script);
+    });
 
   }
 
@@ -707,7 +693,7 @@
 
     textureLoader.load(
 
-      "https://cdn.jsdelivr.net/npm/three-globe@2.31.1/example/img/earth-dark.jpg",
+      "assets/images/earth-dark.jpg",
 
       function (texture) {
 
