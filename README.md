@@ -25,7 +25,7 @@ Canonical production host: https://joinwithbasit.vercel.app
 - Home title and description identify Basit Shahbaz, WordPress development and Join With Basit.
 - New crawlable /about/ profile page includes a visible professional introduction, services, career history, portrait, selected work, contact links and plain-language questions and answers. Its branding matches the existing site, while the homepage retains its creative layout.
 - Homepage includes WebSite, WebPage and Person JSON-LD. The about page includes ProfilePage, Person and WebSite JSON-LD. The stable person ID and sameAs links connect the portfolio with the public LinkedIn and Instagram profiles. No fake reviews, ratings or invented awards are included.
-- Default, stable 96×96 favicon at /favicon.png and multi-size /favicon.ico; the original dark-mode icon remains available to browsers.
+- Permanent black-background favicon at /favicon.png and /favicon.webp (96×96), multi-size /favicon.ico and 180×180 /apple-touch-icon.png. No theme-dependent favicon links.
 - Portrait has a descriptive stable filename, alt text, responsive sizes, Open Graph metadata and an image sitemap reference.
 - /robots.txt allows search crawlers including Googlebot, Bingbot and OAI-SearchBot via its wildcard rule. /sitemap.xml includes both canonical pages and the portrait image.
 - Social sharing metadata, canonical URLs and indexable static HTML are included. Google does not require special AI-only files or FAQ markup for its AI search features.
