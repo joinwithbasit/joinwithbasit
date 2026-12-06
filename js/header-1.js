@@ -547,7 +547,7 @@
 
       "scaleX("+ratio+")";
 
-    let current=null;
+    let current=location.pathname.startsWith("/about") ? links[0] : null;
 
     sectionMap.forEach(function(item){
 

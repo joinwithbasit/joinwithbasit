@@ -6,3 +6,5 @@ window.jwbLoadScrollTrigger=(()=>{let pending;return ()=>{if(window.ScrollTrigge
 const activateScrollTrigger=()=>window.jwbLoadScrollTrigger().catch(()=>{});
 window.addEventListener('scroll',activateScrollTrigger,{passive:true,once:true});
 if(location.hash)activateScrollTrigger();
+
+(()=>{if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;function init(){const glow=document.createElement('div');glow.className='jwb-global-light';glow.setAttribute('aria-hidden','true');document.body.append(glow);let x=0,y=0,pending=false;window.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;x=e.clientX;y=e.clientY;if(!pending){pending=true;requestAnimationFrame(()=>{glow.style.setProperty('--jwb-x',x+'px');glow.style.setProperty('--jwb-y',y+'px');glow.classList.add('is-visible');pending=false})}},{passive:true});document.documentElement.addEventListener('pointerleave',()=>glow.classList.remove('is-visible'));window.addEventListener('blur',()=>glow.classList.remove('is-visible'))}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
