@@ -1,3 +1,45 @@
+
+# Basit Shahbaz — Join With Basit
+
+WordPress Developer, Front-End Developer & Creative Web Designer based in Islamabad, Pakistan.
+
+I build responsive websites, WooCommerce stores and interactive digital experiences that combine thoughtful design, functionality and modern web technologies.
+
+[Official Portfolio](https://joinwithbasit.vercel.app/) · [About Me](https://joinwithbasit.vercel.app/about/) · [LinkedIn](https://www.linkedin.com/in/basit-shahbaz/)
+
+## Core Expertise
+
+- WordPress, Elementor Pro and WooCommerce
+- Front-End Development with HTML, CSS and JavaScript
+- GSAP, ScrollTrigger and Lenis smooth scrolling
+- Interactive Web Design and Creative Development
+- Responsive Design and Website Performance
+- Technical SEO, GEO and AEO
+
+## Selected Portfolio Projects
+
+- [Finspark Finance](https://finspark.finance/)
+- [10X Rising](https://10xrising.com/)
+- [Synovus Energy](https://synovusenergy.com/)
+- [The Vista](https://thevista.one/)
+- [CaterSource TX](https://catersourcetx.com/)
+- [Allora Eyewear](https://alloraeyewear.com/)
+- [Zediwear](https://zediwear.com/)
+- [Daniha](https://daniha.shop/)
+- [Dietitian Dure Sameen](https://dietitianduresameen.com/)
+
+## Professional Focus
+
+My work combines WordPress development with custom front-end interactions, accessible interfaces and performance-conscious design.
+
+I am based in Islamabad, Pakistan, and open to local and remote professional opportunities.
+
+Explore my work at [Join With Basit — Official Portfolio](https://joinwithbasit.vercel.app/).
+
+---
+
+## Portfolio Technical Documentation
+
 # Join With Basit — GEO & AEO V2 (2026-12-15)
 
 This release upgrades the two existing pages without adding any new page, framework, runtime dependency or redesign. The uploaded repository at commit `7d877aca5e30ed7d4a3712763f9194c71b4468ce` matched the live HTML and gallery script byte-for-byte during the audit.
