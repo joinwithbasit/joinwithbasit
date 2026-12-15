@@ -1,3 +1,25 @@
+# Join With Basit — GEO & AEO V2 (2026-12-15)
+
+This release upgrades the two existing pages without adding any new page, framework, runtime dependency or redesign. The uploaded repository at commit `7d877aca5e30ed7d4a3712763f9194c71b4468ce` matched the live HTML and gallery script byte-for-byte during the audit.
+
+## Release changes
+
+- All nine project cards and links are now in the initial HTML. Filtering and expansion enhance persistent DOM nodes; preview iframes load near the viewport and are removed when hidden. The same initial three cards and nine featured carousel projects are retained.
+- Existing hero, skills and About copy now describes the genuine WordPress, Elementor, WooCommerce, GSAP, Lenis and Islamabad context.
+- Existing Person identity remains unchanged; homepage JSON-LD adds an ItemList and four Service entities. About JSON-LD references the portfolio source repository, which is linked visibly on the existing page.
+- Sitemap last-modified dates are updated. Robots.txt stays unchanged. The optional llms.txt includes the repository reference. Vercel configuration normalizes the canonical slash and explicit index URLs.
+- No visual regression is certified: Chromium was unavailable in the preparation environment. Static validation, JS syntax checks and simulated gallery interaction tests passed. The historic performance and browser testing statements below relate to the **previous release only**.
+
+## Deploy
+
+Extract this ZIP, copy its contents into the existing GitHub repository root (not into another nested folder), commit as a new branch, and inspect the Vercel preview. Preserve the previous deployment for rollback. Check both pages on desktop and mobile, both themes, archive filtering, featured carousel, contact interactions and canonical redirects. Merge to main only after preview acceptance. Do not remove the Google verification file or any original asset.
+
+After production deployment, submit the existing sitemap and request inspection of the homepage and /about/ in Google Search Console and Bing Webmaster Tools. No reindexing or deployment action has been performed by preparing this package.
+
+---
+
+## Historical README (previous release)
+
 # Join With Basit — optimized standalone portfolio
 
 This is the complete updated static website. Extract the ZIP, open its folder in VS Code and run Live Server (or `python -m http.server 8000`). For Vercel, commit the contents at the repository root, use the Other framework preset, leave build command empty and serve the root directory. No package installation or build step is required.

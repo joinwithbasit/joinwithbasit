@@ -21,3 +21,6 @@
   .ax .ax-life > .ax-photo,.ax .ax-intro > .ax-photo{aspect-ratio:16/10}
   .ax .ax-mentor-grid > .ax-letter,.ax .ax-life > .ax-life-copy{width:100%;min-width:0;box-sizing:border-box}
 }
+
+/* Inline source and service references; no layout change. */
+.ax .ax-source-link{color:var(--blue);font-weight:650;text-decoration:underline;text-underline-offset:3px}.ax .ax-source-link:hover{color:var(--teal)}
