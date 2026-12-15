@@ -15,110 +15,9 @@
      PROJECT DATABASE
   ========================================= */
 
-  const projects = [
-
-    {
-      name: "Finspark Finance",
-      brand: "finspark.",
-      industry: "Finance & Technology",
-      category: "business",
-      url: "https://finspark.finance/",
-      bg: "#102e31",
-      glow: "#286c60",
-      text: "#d5fff4"
-    },
-
-    {
-      name: "10X Rising",
-      brand: "10X RISING",
-      industry: "Real Estate",
-      category: "business",
-      url: "https://10xrising.com/",
-      bg: "#242722",
-      glow: "#646b48",
-      text: "#eee9d8"
-    },
-
-    {
-      name: "Synovus Energy",
-      brand: "synovus.",
-      industry: "Energy & Business",
-      category: "business",
-      url: "https://synovusenergy.com/",
-      bg: "#122c25",
-      glow: "#2e7054",
-      text: "#d6f5e4"
-    },
-
-    {
-      name: "The Vista",
-      brand: "THE VISTA",
-      industry: "Website Development",
-      category: "business",
-      url: "https://thevista.one/",
-      bg: "#25223c",
-      glow: "#64559b",
-      text: "#ece5ff"
-    },
-
-    {
-      name: "Catersource",
-      brand: "Catersource.",
-      industry: "Food & Catering",
-      category: "commerce",
-      url: "https://catersourcetx.com/",
-      bg: "#38231b",
-      glow: "#a56639",
-      text: "#ffead7"
-    },
-
-    {
-      name: "Allora Eyewear",
-      brand: "ALLORA",
-      industry: "Eyewear & Lifestyle",
-      category: "commerce",
-      url: "https://alloraeyewear.com/",
-      bg: "#bcb4a5",
-      glow: "#f3e6cf",
-      text: "#25221e"
-    },
-
-    {
-      name: "Zediwear",
-      brand: "ZEDIWEAR",
-      industry: "Fashion E-commerce",
-      category: "commerce",
-      url: "https://zediwear.com/",
-      bg: "#1a1a1a",
-      glow: "#454545",
-      text: "#ffffff"
-    },
-
-    {
-      name: "Daniha",
-      brand: "DANIHA",
-      industry: "Fashion & E-commerce",
-      category: "commerce",
-      url: "https://daniha.shop/",
-      bg: "#e0d8ca",
-      glow: "#ffffff",
-      text: "#24211e"
-    },
-
-    {
-      name: "Dietitian Dur-e-Sameen",
-      brand: "Dur-e-Sameen",
-      industry: "Health & Personal Branding",
-      category: "personal",
-      url: "https://dietitianduresameen.com/",
-      bg: "#263a2b",
-      glow: "#64886a",
-      text: "#e1f4d8"
-    }
-
-  ];
-
   const grid = root.querySelector("#jw-project-grid");
+  const allCards = Array.from(grid.querySelectorAll(".jw-project"));
+  const projects = allCards.map(card => ({ ...card.dataset, card }));
   const showButton = root.querySelector("#jw-show-all");
 
   let currentFilter = "all";
@@ -151,74 +50,22 @@
 
     }
 
-    grid.querySelectorAll('iframe').forEach(f => { if(f._previewResize) f._previewResize.disconnect(); if(f._previewObserver) f._previewObserver.disconnect(); });
-    grid.innerHTML = visibleProjects.map(function (project, index) {
-
-      const projectNumber = String(
-        projects.indexOf(project) + 1
-      ).padStart(2, "0");
-
-      const domain = new URL(project.url).hostname;
-
-      return `
-        <article
-          class="jw-card jw-project"
-          style="
-            --project-bg:${project.bg};
-            --project-glow:${project.glow};
-            --project-text:${project.text};
-            animation-delay:${Math.min(index * 65, 300)}ms;
-          ">
-
-          <div class="jw-project-visual jw-live-card">
-            <div class="jw-mini-bar"><span>● ● ●</span><span>${domain}</span></div>
-            <div class="jw-mini-screen">
-              <span class="jw-project-brand">${project.brand}</span>
-              <iframe title="${project.name} live preview" data-src="${project.url}" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-              <a class="jw-mini-open" href="${project.url}" target="_blank" rel="noopener noreferrer" aria-label="Open ${project.name}">Open website ↗</a>
-            </div>
-          </div>
-
-          <div class="jw-project-info">
-
-            <div>
-              <h4>${project.name}</h4>
-              <p>${project.industry}</p>
-            </div>
-
-            <a
-              class="jw-project-link"
-              href="${project.url}"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Open ${project.name}">
-              ↗
-            </a>
-
-          </div>
-
-        </article>
-      `;
-
-    }).join("");
-
-    // Load only archive previews approaching the viewport.
-    grid.querySelectorAll('.jw-mini-screen').forEach(function (screen) {
-      const frame = screen.querySelector('iframe');
-      function sizePreview() {
-        const scale = screen.clientWidth / 1280;
-        if (scale > 0) { frame.style.transform = 'scale(' + scale + ')'; frame.style.height = (screen.clientHeight / scale) + 'px'; }
+    // Static content is never discarded. The collapsed gallery controls visibility.
+    const visible = new Set(visibleProjects.map(p => p.card));
+    allCards.forEach(card => {
+      const show = visible.has(card);
+      const wasHidden = card.hidden;
+      card.hidden = !show;
+      card.style.display = show ? "" : "none";
+      if (!show) {
+        unloadPreview(card);
+        return;
       }
-      sizePreview();
-      if ('ResizeObserver' in window) {
-        const ro = new ResizeObserver(sizePreview); ro.observe(screen);
-        frame._previewResize = ro;
-      }
-      function load() { frame.src = frame.dataset.src; }
-      if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver(entries => { if (entries[0].isIntersecting) { io.disconnect(); load(); } }, {rootMargin:'100px'});
-        io.observe(screen); frame._previewObserver = io;
-      } else load();
+      const index = visibleProjects.findIndex(p => p.card === card);
+      card.style.order = index;
+      card.style.animationDelay = Math.min(index * 65, 300) + "ms";
+      if (wasHidden) { card.style.animation = "none"; void card.offsetWidth; card.style.animation = ""; }
+      setupPreview(card);
     });
 
     showButton.style.display =
@@ -239,36 +86,62 @@
         ? "Collapse project archive"
         : "Discover all 9 projects";
 
-    /* Mouse-responsive card lighting */
-
-    if (!reducedMotion) {
-
-      grid.querySelectorAll(".jw-project-visual").forEach(function (card) {
-
-        card.addEventListener("pointermove", function (event) {
-
-          if (event.pointerType === "touch") return;
-
-          const rect = card.getBoundingClientRect();
-
-          const x = (event.clientX - rect.left) / rect.width * 100;
-          const y = (event.clientY - rect.top) / rect.height * 100;
-
-          card.style.setProperty("--mx", x + "%");
-          card.style.setProperty("--my", y + "%");
-
-        });
-
-        card.addEventListener("pointerleave", function () {
-          card.style.setProperty("--mx", "50%");
-          card.style.setProperty("--my", "50%");
-        });
-
-      });
-
-    }
-
   }
+
+  function unloadPreview(card) {
+    const frame = card.querySelector("iframe");
+    if (!frame) return;
+    frame._previewResize?.disconnect();
+    frame._previewObserver?.disconnect();
+    frame.remove();
+  }
+
+  function setupPreview(card) {
+    if (card.querySelector("iframe")) return;
+    const screen = card.querySelector(".jw-mini-screen");
+    const frame = document.createElement("iframe");
+    frame.title = card.dataset.name + " live preview";
+    frame.loading = "lazy";
+    frame.tabIndex = -1;
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    screen.insertBefore(frame, screen.querySelector(".jw-mini-open"));
+    function sizePreview() {
+      const scale = screen.clientWidth / 1280;
+      if (scale > 0) {
+        frame.style.transform = "scale(" + scale + ")";
+        frame.style.height = screen.clientHeight / scale + "px";
+      }
+    }
+    sizePreview();
+    if ("ResizeObserver" in window) {
+      const ro = new ResizeObserver(sizePreview);
+      ro.observe(screen);
+      frame._previewResize = ro;
+    }
+    function load() { if (frame.isConnected && !card.hidden) frame.src = card.dataset.url; }
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(entries => {
+        if (entries[0].isIntersecting) { io.disconnect(); load(); }
+      }, { rootMargin: "100px" });
+      io.observe(screen);
+      frame._previewObserver = io;
+    } else load();
+  }
+
+  // Bind lighting once per persistent card, not on every filter.
+  if (!reducedMotion) allCards.forEach(project => {
+    const card = project.querySelector(".jw-project-visual");
+    card.addEventListener("pointermove", event => {
+      if (event.pointerType === "touch") return;
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (event.clientX - rect.left) / rect.width * 100 + "%");
+      card.style.setProperty("--my", (event.clientY - rect.top) / rect.height * 100 + "%");
+    });
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--mx", "50%");
+      card.style.setProperty("--my", "50%");
+    });
+  });
 
   renderProjects();
 
@@ -320,17 +193,7 @@
   const featured = root.querySelector('.jw-featured');
   const screen = featured.querySelector('.jw-browser-screen');
   const template = screen.firstElementChild.cloneNode(true);
-  const descriptions = [
-    'A digital experience for financial services, built around clarity and customer enquiries.',
-    'A digital presence for real estate, designed around property discovery and enquiries.',
-    'A business website presenting energy services and company information.',
-    'A digital experience focused on website development and online presence.',
-    'A catering website presenting food services and customer enquiries.',
-    'An eyewear shopping experience focused on products and lifestyle.',
-    'A fashion storefront designed around product discovery and shopping.',
-    'An online fashion destination for discovering and shopping collections.',
-    'A personal brand website focused on nutrition and health services.'
-  ];
+  const descriptions = projects.map(p => p.description);
   let active = 0, timer, hovered = false, focused = false, visible = true, preview = false, paused = reducedMotion;
   const controls = document.createElement('div');
   controls.className = 'jw-rotation-controls';
