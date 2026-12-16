@@ -1,234 +1,50 @@
-
-
-(function(){
-
-  const hero=document.getElementById("jwb-hero-v3");
-
-  if(!hero) return;
-
-  const portrait=hero.querySelector(".jh-portrait");
-
-  if(!portrait || portrait.dataset.glassReady) return;
-
-  portrait.dataset.glassReady="true";
-
-  const background=portrait.querySelector(
-    ".jh-portrait-background"
-  );
-
-  const title=portrait.querySelector(
-    ".jh-portrait-type"
-  );
-
-  if(title){
-
-    title.textContent="CREATE.";
-
-  }
-
-
-  /* Remove excess old orbital rings */
-
-  portrait.querySelectorAll(".jh-orbit")
-    .forEach(function(ring){
-
-      ring.remove();
-
-    });
-
-
-  /* Add subtle 3D orbital element */
-
-  if(background){
-
-    background.insertAdjacentHTML(
-      "beforeend",
-      `
-      <div class="jh-3d-orbit" aria-hidden="true">
-        <div class="jh-orbit-ring"></div>
-      </div>
-      `
-    );
-
-  }
-
-
-  /* Add floating glass elements */
-
-  portrait.insertAdjacentHTML(
-    "beforeend",
-    `
-
-    <div class="jh-float-anchor jh-float-left"
-         aria-hidden="true">
-
-      <div class="jh-glass-chip">
-
-        <div class="jh-glass-icon">
-
-          <svg viewBox="0 0 24 24">
-            <path d="m8 6-6 6 6 6"/>
-            <path d="m16 6 6 6-6 6"/>
-            <path d="m14 4-4 16"/>
-          </svg>
-
-        </div>
-
-        <div class="jh-glass-copy">
-
-          <small>THINK IN</small>
-          <strong>Code.</strong>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <div class="jh-float-anchor jh-float-right"
-         aria-hidden="true">
-
-      <div class="jh-glass-chip">
-
-        <div class="jh-glass-icon">
-
-          <svg viewBox="0 0 24 24">
-
-            <path d="
-              M12 2
-              Q12 12 22 12
-              Q12 12 12 22
-              Q12 12 2 12
-              Q12 12 12 2
-            "/>
-
-          </svg>
-
-        </div>
-
-        <div class="jh-glass-copy">
-
-          <small>FEEL IN</small>
-          <strong>Design.</strong>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <div class="jh-explore-hint"
-         aria-hidden="true">
-
-      <svg viewBox="0 0 24 24">
-
-        <path d="
-          M4 3
-          20 12
-          13 14
-          10 21
-          4 3Z
-        "/>
-
-      </svg>
-
-      Move to explore
-
-    </div>
-
-    `
-  );
-
-
-  /* Refine caption */
-
-  const caption=portrait.querySelector(
-    ".jh-portrait-caption"
-  );
-
-  if(caption){
-
-    caption.innerHTML=`
-
-      <span class="jh-caption-line"></span>
-
-      <strong>Powered by curiosity.</strong>
-
-      <small>Designer. Developer. Human.</small>
-
-    `;
-
-  }
-
-
-  /* =================================
-     MULTI-LAYER 3D PARALLAX
-  ================================= */
-
-  const reduced=window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  );
-
-  let frame=null;
-
-  portrait.addEventListener(
-    "pointermove",
-    function(e){
-
-      if(
-        reduced.matches ||
-        e.pointerType==="touch"
-      ) return;
-
-      const rect=portrait.getBoundingClientRect();
-
-      const x=
-        ((e.clientX-rect.left)/rect.width-.5)*2;
-
-      const y=
-        ((e.clientY-rect.top)/rect.height-.5)*2;
-
-      if(frame){
-
-        cancelAnimationFrame(frame);
-
-      }
-
-      frame=requestAnimationFrame(function(){
-
-        portrait.style.setProperty(
-          "--px",
-          x.toFixed(3)
-        );
-
-        portrait.style.setProperty(
-          "--py",
-          y.toFixed(3)
-        );
-
-      });
-
-    }
-  );
-
-
-  portrait.addEventListener(
-    "pointerleave",
-    function(){
-
-      if(frame){
-
-        cancelAnimationFrame(frame);
-
-      }
-
-      portrait.style.setProperty("--px","0");
-      portrait.style.setProperty("--py","0");
-
-    }
-  );
-
+/* Approved portrait: responsive alpha light, pointer parallax, CSS idle motion. */
+(() => {
+ const card=document.querySelector('#jwb-hero-v3 .jhpv-card');
+ if(!card||card.dataset.opticalReady)return;
+ card.dataset.opticalReady='true';
+ const subject=card.querySelector('.jhpv-subject'),portrait=subject.querySelector('img');
+ function syncLight(){
+   // Reuse the exact image already selected by the browser; no duplicate full-resolution download.
+   if(!portrait.currentSrc||!portrait.naturalWidth)return;
+   subject.style.setProperty('--subject-mask','url('+JSON.stringify(portrait.currentSrc)+')');
+   subject.classList.add('jhpv-has-light');
+ }
+ portrait.addEventListener('load',syncLight);
+ if(portrait.complete)syncLight();
+ const hover=matchMedia('(hover:hover) and (pointer:fine)');
+ const reduce=matchMedia('(prefers-reduced-motion:reduce)');
+ let raf=0,x=0,y=0;
+ function render(){
+   raf=0;
+   card.style.setProperty('--x',x.toFixed(3));
+   card.style.setProperty('--y',y.toFixed(3));
+ }
+ function reset(){
+   if(raf)cancelAnimationFrame(raf);
+   raf=0;x=y=0;card.classList.remove('jhpv-is-hovered');render();
+ }
+ card.addEventListener('pointermove',event=>{
+   if(!hover.matches||reduce.matches||event.pointerType!=='mouse')return;
+   const rect=card.getBoundingClientRect();
+   if(!rect.width||!rect.height)return;
+   x=Math.max(-1,Math.min(1,(event.clientX-rect.left)/rect.width*2-1));
+   y=Math.max(-1,Math.min(1,(event.clientY-rect.top)/rect.height*2-1));
+   card.classList.add('jhpv-is-hovered');
+   if(!raf)raf=requestAnimationFrame(render);
+ },{passive:true});
+ card.addEventListener('pointerleave',reset);
+ card.addEventListener('pointercancel',reset);
+ hover.addEventListener?.('change',reset);
+ reduce.addEventListener?.('change',reset);
+ window.addEventListener('blur',reset);
+ if('IntersectionObserver' in window){
+   const observer=new IntersectionObserver(entries=>{
+     for(const entry of entries){
+       card.toggleAttribute('data-optical-paused',!entry.isIntersecting);
+       if(!entry.isIntersecting)reset();
+     }
+   },{rootMargin:'0px',threshold:0});
+   observer.observe(card);
+ }
 })();
-

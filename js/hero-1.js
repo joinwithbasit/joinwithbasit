@@ -14,41 +14,6 @@
 
 
   /* =================================
-     PORTRAIT INTERACTIVE LIGHTING
-  ================================= */
-
-  const portrait=hero.querySelector(".jh-portrait");
-
-  portrait.addEventListener("pointermove",function(e){
-
-    if(reduced.matches || e.pointerType==="touch"){
-      return;
-    }
-
-    const rect=portrait.getBoundingClientRect();
-
-    const x=(e.clientX-rect.left)/rect.width;
-    const y=(e.clientY-rect.top)/rect.height;
-
-    portrait.style.setProperty(
-      "--jh-x",x*100+"%"
-    );
-
-    portrait.style.setProperty(
-      "--jh-y",y*100+"%"
-    );
-
-  });
-
-  portrait.addEventListener("pointerleave",function(){
-
-    portrait.style.setProperty("--jh-x","50%");
-    portrait.style.setProperty("--jh-y","50%");
-
-  });
-
-
-  /* =================================
      SMOOTH SCROLL NAVIGATION
   ================================= */
 

@@ -1,0 +1,15 @@
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>BuildWithBasit — Visual website builder</title><link rel="icon" href="brand.svg" type="image/svg+xml"><link rel="stylesheet" href="editor.css"></head><body>
+<header class="top"><div class="top-left"><a class="brand" href="../" target="_top"><img src="brand.svg" width="36" height="36" alt=""><span class="brand-word">buildwithbasit<span>.</span></span></a><div class="top-history" id="history"></div></div><div class="devices" id="devices" role="group" aria-label="Canvas viewport"></div><div class="top-actions" id="top-actions"></div></header>
+<main id="workspace" class="workspace">
+<aside class="inspector" id="inspector"><div class="tabs" id="tabs"></div><div class="inspector-body" id="inspector-body"></div><div class="inspector-foot"><span class="status-dot"></span><span id="save-status" role="status">Ready to build</span><button id="tips-toggle" type="button">Tips on</button></div></aside>
+<section class="stage" aria-label="Live canvas">
+<div class="stage-bar"><div><span class="status-dot"></span><b id="project-title">Untitled project</b></div><span id="viewport-label">Desktop</span><div class="stage-controls"><button id="help-toggle" type="button" class="small-btn" aria-expanded="true">Help</button><button id="canvas-add" type="button" class="small-btn primary">Add section</button></div></div>
+<div class="viewport" id="viewport" tabindex="0"><div class="paper" id="paper"><div id="canvas"></div></div></div>
+<aside id="help-dock" class="help-dock" aria-label="Building help" hidden><div id="guide" class="guide" hidden></div><div id="tip" class="tip" hidden aria-live="polite"></div></aside>
+<div class="stage-foot"><span id="selected-label">Select an element to edit</span><button class="small-btn" id="check-btn">Health check</button></div>
+</section>
+</main>
+<nav class="mobile-bar" id="mobile-bar" aria-label="Editor tools"></nav>
+<div id="context-menu" class="context-menu" role="menu" aria-label="Editor actions" hidden></div>
+<dialog id="modal"><div id="modal-content"></div></dialog><div id="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="editor.js"></script></body></html>

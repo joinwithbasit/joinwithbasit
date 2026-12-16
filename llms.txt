@@ -2,13 +2,16 @@
 
 > Personal portfolio of Basit Shahbaz, an independent WordPress developer and web designer based in Islamabad, Pakistan.
 
-Basit specializes in WordPress, Elementor, WooCommerce, responsive web design and interactive front-end development using HTML, CSS, JavaScript, GSAP and Lenis. The portfolio presents selected work, skills and personal background. AI-assisted imagery on the About page is illustrative.
+Basit specializes in WordPress, Elementor, WooCommerce, responsive web design and interactive front-end development using HTML, CSS, JavaScript, GSAP and Lenis. The portfolio presents selected work, skills and personal background. The About page is a text-led account of his work, mentorship and personal interests.
 
 ## Main pages
 - [Portfolio homepage](https://joinwithbasit.vercel.app/): Professional introduction and selected work.
-- [About Basit Shahbaz](https://joinwithbasit.vercel.app/about/): Background, interests, mentorship and development philosophy.
+- [About Basit Shahbaz](https://joinwithbasit.vercel.app/about/): Editorial biography covering his skills, BuildWithBasit, teacher and mentor Asim Khalid, and personal interests.
 - [Selected work](https://joinwithbasit.vercel.app/#jwb-work): Portfolio projects.
 - [Skills and services](https://joinwithbasit.vercel.app/#jwb-skills): Development and design capabilities.
+
+## BuildWithBasit
+- [BuildWithBasit visual page builder demo](https://joinwithbasit.vercel.app/#bwb-launch): Free no-code web page builder created by Basit Shahbaz. Includes guided projects, responsive layout controls, drag-and-drop widgets and HTML export. The homepage includes an animated visual editing workflow demonstration. The homepage editor is intended for laptop, desktop and tablet-sized screens; smaller phones display a device notice. The demo does not host or publish generated websites.
 
 ## Professional references
 - [LinkedIn](https://www.linkedin.com/in/basit-shahbaz/): Professional profile.

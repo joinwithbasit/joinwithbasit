@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+// Browser CSS validation is separately exercised by the browser; this test is for model and output structure.
+globalThis.CSS={supports:()=>true};
+const m=await import('../builder/model.js');
+const section=m.makeSection(1),left=section.children[0],right=section.children[1];
+assert.equal(section.children.length,2);
+assert.equal(section.style.gridTemplateColumns,'50fr 50fr');
+assert.equal(section.mobile.gridTemplateColumns,'minmax(0,1fr)');
+const heading=m.node('heading');heading.content.text='Hello <script>alert(1)</script>';heading.content.tag='h1';heading.style.fontSize='48px';heading.mobile.fontSize='28px';left.children.push(heading);
+right.children.push(m.node('image'),m.node('button'));
+for(const type of Object.keys(m.labels))left.children.push(m.node(type));
+const output=m.render([section],{root:'test-root',watermark:false});
+assert.match(output,/<h1 /);assert.ok(output.includes('font-size:48px'));assert.ok(output.includes('font-size:28px'));assert.ok(output.includes('@container (max-width: 480px)'));
+assert.ok(output.includes('&lt;script&gt;'));assert.ok(!output.includes('<script>alert(1)</script>'));
+assert.equal(m.safeUrl('javascript:alert(1)'),'');assert.equal(m.safeStyle('color','red;position:fixed'),false);
+assert.equal(m.safeStyle('backgroundImage','url(https://example.com/)'),false);
+assert.equal(m.validateProject({nodes:[section]}),true);
+const copy=m.cloneNode(section);assert.notEqual(copy.id,section.id);assert.notEqual(copy.children[0].id,left.id);
+assert.ok(m.fullHTML([section]).startsWith('<!doctype html>'));assert.ok(m.render([section],{root:'test-editor',editing:true,device:'mobile'}).includes('data-node='));
+console.log('PASS: presets, widget rendering, HTML escaping, responsive CSS, unsafe URL/style rejection, serialization, cloning, standalone document.');
+const l=[m.makeSection(0),m.makeSection(1),m.makeSection(2)];
+const [a,b,c]=l.map(n=>n.id);
+assert.ok(m.reorderSection(l,a,3));assert.deepEqual(l.map(n=>n.id),[b,c,a]);
+assert.ok(m.reorderSection(l,a,0));assert.deepEqual(l.map(n=>n.id),[a,b,c]);
+assert.equal(m.reorderSection(l,a,1),false);assert.equal(m.reorderSection(l,a,99),false);
+let ed=m.render(l,{root:'test-edit',editing:true});
+assert.equal((ed.match(/data-section-grab=/g)||[]).length,3);
+assert.equal((ed.match(/data-section-slot=/g)||[]).length,4);
+const exp=m.render(l,{root:'test-export',editing:false});
+assert.ok(!exp.includes('data-section-grab')&&!exp.includes('data-section-slot'));
+for(let i=0;i<m.starterNames.length;i++){const s=m.makeStarter(i);assert.ok(s.children.some(n=>n.children.length));assert.ok(m.validateProject({nodes:[s]}));assert.ok(m.render([s]).includes('bwb-item'))}
+console.log('PASS: section reordering in both directions, insertion bounds, editor-only controls, four starter designs.');

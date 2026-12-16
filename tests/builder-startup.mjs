@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+const els=new Map();
+const classes=()=>({add(){},remove(){},contains(){return false}});
+const make=id=>({id,hidden:['guide','tip','context-menu','help-dock'].includes(id),open:false,style:{},classList:classes(),textContent:'',innerHTML:'',setAttribute(){},addEventListener(){},showModal(){this.open=true},close(){this.open=false}});
+const store=new Map();
+globalThis.localStorage={getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)};
+globalThis.sessionStorage=localStorage;
+globalThis.CSS={supports:()=>true};globalThis.location={search:'',origin:'http://localhost',href:'http://localhost/builder/'};
+globalThis.parent={};globalThis.window={addEventListener(){}};
+globalThis.document={documentElement:{dataset:{}},getElementById(id){if(!els.has(id))els.set(id,make(id));return els.get(id)},addEventListener(){}};
+await import('../builder/editor.js');
+assert.match(els.get('canvas').innerHTML,/Add your first section/);
+assert.match(els.get('modal-content').innerHTML,/Guide me/);
+assert.match(els.get('modal-content').innerHTML,/Start from scratch/);
+assert.equal(els.get('modal').open,true);
+assert.equal(els.get('help-dock').hidden,true);
+console.log('PASS: editor module startup, blank canvas, direct-entry onboarding, help dock initially hidden (DOM shim; no visual rendering).');
